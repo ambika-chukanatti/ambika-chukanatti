@@ -1,20 +1,13 @@
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=13&duration=1&repeat=false&color=8892B0&center=true&vCenter=true&width=800&height=40&letterSpacing=8px&lines=AMBIKA+CHUKANATTI" alt="AMBIKA CHUKANATTI"/>
+
+<br/>
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=38&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=800&height=54&letterSpacing=5px&lines=AMBIKA+CHUKANATTI" alt="Ambika Chukanatti"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=13&duration=1&repeat=false&color=8892B0&center=true&vCenter=true&width=800&height=36&letterSpacing=8px&lines=FULL-STACK+%E2%80%A2+AI+%E2%80%A2+BUILDER" alt="Full-Stack, AI, Builder"/>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=600&height=40&letterSpacing=6px&lines=%5B+ABOUT+%5D" alt="About"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=600&height=36&letterSpacing=6px&lines=%5B+ABOUT+%5D" alt="About"/>
 
 <table>
-<tr>
-<td align="center" valign="middle" width="200"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=12&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=190&height=26&letterSpacing=2px&lines=NAME" alt="Name"/></td>
-<td valign="middle" width="410"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=14&duration=1&repeat=false&color=8892B0&center=false&vCenter=true&width=400&height=26&lines=Ambika+Chukanatti" alt="Ambika Chukanatti"/></td>
-</tr>
 <tr>
 <td align="center" valign="middle"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=12&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=190&height=26&letterSpacing=2px&lines=ROLE" alt="Role"/></td>
 <td valign="middle"><img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=14&duration=1&repeat=false&color=8892B0&center=false&vCenter=true&width=400&height=26&lines=Full-Stack+Developer" alt="Full-Stack Developer"/></td>
@@ -35,7 +28,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=600&height=40&letterSpacing=6px&lines=%5B+TECH+STACK+%5D" alt="Tech Stack"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=600&height=36&letterSpacing=6px&lines=%5B+TECH+STACK+%5D" alt="Tech Stack"/>
 
 <table>
 <tr>
@@ -62,7 +55,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=600&height=40&letterSpacing=6px&lines=%5B+CONNECT+%5D" alt="Connect"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=600&height=36&letterSpacing=6px&lines=%5B+CONNECT+%5D" alt="Connect"/>
 
 <a href="https://github.com/ambika-chukanatti"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="32" alt="GitHub"/></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/ambika-chukanatti-70362b1a4"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="32" alt="LinkedIn"/></a>&nbsp;&nbsp;
