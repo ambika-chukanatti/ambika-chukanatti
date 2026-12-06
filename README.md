@@ -65,8 +65,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=1&repeat=false&color=00F0FF&center=true&vCenter=true&width=600&height=40&letterSpacing=6px&lines=%5B+CONNECT+%5D" alt="Connect"/>
 
 <a href="https://github.com/ambika-chukanatti"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="32" alt="GitHub"/></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="32" alt="LinkedIn"/></a>&nbsp;&nbsp;
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="32" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/ambika-chukanatti-70362b1a4"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="32" alt="LinkedIn"/></a>&nbsp;&nbsp;
+<a href="ambikachukanatti@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="32" alt="Email"/></a>
 
 <br/>
 
